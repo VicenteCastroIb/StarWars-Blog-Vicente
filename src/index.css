@@ -1,0 +1,106 @@
+.logo {
+    width: 200px;
+    height: auto;
+}
+
+.btn {
+    font-size: 23px;
+    color: white !important;
+    border: 0cap;
+}
+
+.opciones {
+    margin-right: 110px;
+    padding-bottom: 18px;
+    color: rgb(228, 232, 235);
+}
+
+.opciones h3:not(:last-child) {
+    border-right: 1px solid rgba(255, 255, 255, 0.3);
+    padding-right: 3rem;
+    line-height: 1;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+.contenedor {
+    background-image: url("https://images.unsplash.com/photo-1544656376-ffe19d4b7353?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2llbG8lMjBuZWdyb3xlbnwwfHwwfHx8MA%3D%3D");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-attachment: fixed;
+    color: white;
+}
+
+.card {
+    width: 220px !important;
+    height: auto !important;
+}
+
+.cardimg {
+    width: 100% !important;
+    height: 250px !important;
+    object-fit: cover;
+
+}
+
+.characterimg {
+    width: 865px;
+    height: 550px;
+    object-fit: cover;
+    margin-left: 150px;
+}
+
+.descripcion {
+    margin-right: 150px;
+    background-color: rgb(36, 36, 36);
+    color: rgb(158, 158, 158);
+    font-family: sans-serif;
+    font-weight: 400 !important;
+}
+
+.linea-vertical {
+    width: 7px;
+    background-color: #3d3d3d;
+    align-self: stretch;
+}
+
+.seccion-principal,
+.detalles {
+    margin-left: 150px;
+    margin-right: 150px;
+}
+
+.characterimg {
+    width: 865px;
+    height: 550px;
+    object-fit: cover;
+    margin-left: 0;
+}
+
+.descripcion {
+    flex-grow: 1;
+    background-color: rgb(36, 36, 36);
+    color: rgb(158, 158, 158);
+    margin-right: 0;
+}
+
+.detalles {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #3d3d3d;
+    padding-top: 30px;
+}
+
+.detalles>div {
+    flex: 1;
+    text-align: left;
+    padding: 0 15px;
+}
+
+.detalles>div:not(:last-child) {
+    border-right: 1px solid #3d3d3d;
+}
